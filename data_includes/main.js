@@ -3,10 +3,10 @@
 PennController.ResetPrefix(null);
 
 PennController.SetCounter( "setcounter" );
-PennController.Sequence("setcounter","demoquestionnaire", "Instruction", randomize("norming"), SendResults(), "bye" );
+PennController.Sequence("setcounter", "consent", "demoquestionnaire", "Instruction", randomize("norming"), SendResults(), "bye" );
 
 PennController("consent",
-    newHtml("consent", "consent.html").print(),
+    newHtml("consent", "consent_mit.html").print(),
     newButton("agree", "I agree").print().wait()
 )
 
@@ -30,7 +30,6 @@ PennController("Instruction",
     newText("<p> Note that there is no 'right answer.' (but there will be some attention checks). So don't overthink or spend too much time on each sentence pair (please read the entire sentences at least once though!). Please rate each sentence using your intuition as a native speaker of English. </p>").center().print(),
     newButton("Start").settings.size(168, 24).print().wait()
 )
-
 
 PennController.Template("target_accept.csv",
     variable => PennController("norming",
@@ -91,7 +90,7 @@ PennController.Template("prime_accept_stimulus.csv",
 
 
 newTrial("bye" ,
-    newText("Thank you for your participation! Please go to the follwing to varify your participation: <a href='https://app.prolific.com/submissions/complete?cc=C79WNHRW'> https://app.prolific.com/submissions/complete?cc=C79WNHRW </a> ").print(),
+    newText("Thank you for your participation! Please go to the follwing to verify your participation: <a href='https://app.prolific.com/submissions/complete?cc=C79WNHRW'> https://app.prolific.com/submissions/complete?cc=C79WNHRW </a> ").print(),
     newButton().wait()  // Wait for a click on a non-displayed button = wait here forever
 )
 

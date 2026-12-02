@@ -13,13 +13,13 @@ Item,Sentence,PrimeType,StimType
 1012,John laughed his friend after class.,filler_bad,filler_bad
 1013,The girl will be danced.,filler_bad,filler_bad
 1014,The director was instructed the actor.,filler_bad,filler_bad
-1015,Which doctor did the patient see?,filler_good,filler_good
-1016,Which cat did the girl play with after feeding?,filler_good,filler_good
-1017,Which heater did the man replace after breaking?,filler_good,filler_good
-1018,Which TV show did the boy watch without complaining about?,filler_good,filler_good
-1019,Which hospital did the man go to?,filler_good,filler_good
-1020,Which toy did the woman wonder whether the baby likes?,filler_bad,filler_bad
-1021,Which stroller did the man wonder where his wife bought?,filler_bad,filler_bad
-1022,Which bus did you wonder how the bus driver drives?,filler_bad,filler_bad
-1023,Which carpet did the salesman wonder whether the customer likes?,filler_bad,filler_bad
-1024,Which phone did the engineer wonder where it is invented?,filler_bad,filler_bad
+1015,A mechanic fixed the brakes on my bicycle.,filler_good,filler_good
+1016,Each tourist bought a postcard at the station.,filler_good,filler_good
+1017,Lucy poured some milk into her coffee.,filler_good,filler_good
+1018,Their cousin baked many cookies for the party.,filler_good,filler_good
+1019,That painter sold every canvas at the gallery.,filler_good,filler_good
+1020,The chef sliced a onions for the stew.,filler_bad,filler_bad
+1021,Gardener watered the roses before breakfast.,filler_bad,filler_bad
+1022,My neighbor painted his the fence last weekend.,filler_bad,filler_bad
+1023,Every children in the village received a gift.,filler_bad,filler_bad
+1024,Sarah borrowed much books from the library.,filler_bad,filler_bad
